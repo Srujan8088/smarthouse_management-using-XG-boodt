@@ -1,0 +1,43 @@
+{
+  "timestamp": "20250927_093843",
+  "target": "House.overall..kW.",
+  "test_size": 0.1,
+  "random_state": 35,
+  "metrics": {
+    "AdaBoost": {
+      "rmse": 17.85731140043307,
+      "mape": 27.877657185748223,
+      "r2": 0.8712917078110753,
+      "model_path": "machine-learning-training\\artifacts\\models\\20250927_093843_adaboost.pkl",
+      "predictions_path": "machine-learning-training\\artifacts\\predictions\\20250927_093843_adaboost_predictions.csv"
+    },
+    "RandomForest": {
+      "rmse": 19.716219150673485,
+      "mape": 27.581407518541535,
+      "r2": 0.8431004647036685,
+      "model_path": "machine-learning-training\\artifacts\\models\\20250927_093843_randomforest.pkl",
+      "predictions_path": "machine-learning-training\\artifacts\\predictions\\20250927_093843_randomforest_predictions.csv"
+    },
+    "GradientBoosting": {
+      "rmse": 18.813579261564456,
+      "mape": 26.490963523217392,
+      "r2": 0.8571378313092056,
+      "model_path": "machine-learning-training\\artifacts\\models\\20250927_093843_gradientboosting.pkl",
+      "predictions_path": "machine-learning-training\\artifacts\\predictions\\20250927_093843_gradientboosting_predictions.csv"
+    },
+    "XGBoost": {
+      "rmse": 17.657731790932317,
+      "mape": 24.786136672230498,
+      "r2": 0.8741526092714578,
+      "model_path": "machine-learning-training\\artifacts\\models\\20250927_093843_xgboost.pkl",
+      "predictions_path": "machine-learning-training\\artifacts\\predictions\\20250927_093843_xgboost_predictions.csv"
+    },
+    "LightGBM": {
+      "rmse": 18.0322833029575,
+      "mape": 25.125330448835985,
+      "r2": 0.8687570971825167,
+      "model_path": "machine-learning-training\\artifacts\\models\\20250927_093843_lightgbm.pkl",
+      "predictions_path": "machine-learning-training\\artifacts\\predictions\\20250927_093843_lightgbm_predictions.csv"
+    }
+  }
+}

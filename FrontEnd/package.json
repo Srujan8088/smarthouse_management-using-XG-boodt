@@ -1,0 +1,71 @@
+{
+  "name": "tech-training-platform",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@google/model-viewer": "^4.1.0",
+    "@headlessui/react": "^1.7.17",
+    "@pmmmwh/react-refresh-webpack-plugin": "^0.5.10",
+    "@react-spring/three": "9.7.3",
+    "@react-three/drei": "^9.0.0",
+    "@react-three/fiber": "^8.0.0",
+    "@react-three/postprocessing": "2.14.8",
+    "@react-three/xr": "^6.0.0",
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0",
+    "@use-gesture/react": "^10.2.24",
+    "axios": "^1.13.1",
+    "ajv": "6.12.6",
+    "ajv-keywords": "3.5.2",
+    "chart.js": "^4.3.0",
+    "core-js-pure": "^3.30.1",
+    "framer-motion": "6.5.1",
+    "history": "^5.3.0",
+    "lucide-react": "^0.554.0",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^5.2.0",
+    "react-device-detect": "^2.2.3",
+    "react-dom": "^18.2.0",
+    "react-helmet-async": "^1.3.0",
+    "react-icons": "^4.10.1",
+    "react-refresh": "0.11.0",
+    "react-router-dom": "^6.15.0",
+    "react-scripts": "5.0.1",
+    "three": "^0.172.0",
+    "web-vitals": "^2.1.4",
+    "zustand": "^4.5.7"
+  },
+  "scripts": {
+    "start": "set DISABLE_ESLINT_PLUGIN=true && set NODE_OPTIONS=--openssl-legacy-provider && craco start",
+    "build": "craco build",
+    "test": "craco test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@craco/craco": "^7.1.0",
+    "cross-env": "^10.1.0"
+  },
+  "description": "- **Modern Design**: Dark theme with electric green/cyan accents and gradients\r - **Fully Responsive**: Optimized for desktop, tablet, and mobile devices\r - **Smooth Animations**: Framer Motion powered micro-interactions\r - **AI-Powered Forecasting**: XGBoost models for energy consumption predictions\r - **Real-time Monitoring**: Live energy usage tracking with appliance breakdown\r - **Anomaly Detection**: Isolation Forest-based anomaly detection\r - **What-If Analysis**: Scenario simulation with cost impact calculations\r - **Intelligent Recommendations**: AI-generated energy-saving suggestions\r - **Appliance Profiling**: Efficiency scoring, performance tracking, and maintenance alerts\r Animations are configured in individual components using Framer Motion. Common patterns:\r - **Fade in**: `initial={{ opacity: 0 }} animate={{ opacity: 1 }}`\r - **Slide up**: `initial={{ y: 20 }} animate={{ y: 0 }}`\r - **Stagger**: Use `delay` prop for sequential animations",
+  "main": ".eslintrc.js",
+  "author": "",
+  "license": "ISC"
+}
